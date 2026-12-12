@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المحاضرة 11: التشريع (Legislation)</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ec;--card:#fffefb;--ink:#26302d;--mute:#6b766f;--acc:#2f6f62;--acc2:#e8f1ee;--hi:#f6e9c2;--line:#e6e0d2;--ok:#2f7d5b;--bad:#b4534b;--fs:19px;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121816;--card:#1a2320;--ink:#e3e7e2;--mute:#97a39c;--acc:#6fc3ad;--acc2:#1f2f2a;--hi:#3a3622;--line:#2a3631;--ok:#5cc79a;--bad:#e58f86;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121816;--card:#1a2320;--ink:#e3e7e2;--mute:#97a39c;--acc:#6fc3ad;--acc2:#1f2f2a;--hi:#3a3622;--line:#2a3631;--ok:#5cc79a;--bad:#e58f86;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.95 'Noto Naskh Arabic',serif;-webkit-text-size-adjust:100%}
+main{max-width:680px;margin:auto;padding:0 14px 60px}
+button,select{font:inherit;font-size:.85em;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:2px 12px;cursor:pointer;min-height:38px}
+button:active{transform:scale(.97)}
+button.pri{background:var(--acc);color:var(--bg);border-color:var(--acc);font-weight:700}
+button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}button.no{background:var(--bad);color:#fff;border-color:var(--bad)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:8px 0 6px;margin:0 -14px;padding-inline:14px;border-bottom:1px solid var(--line)}
+.teacher{display:flex;gap:10px;align-items:center}
+.eq{display:flex;gap:3px;align-items:center;height:30px;width:30px;flex:none}
+.eq i{flex:1;height:6px;background:var(--acc);border-radius:3px;opacity:.35}
+.talk .eq i{opacity:1;animation:b .5s infinite alternate}
+.talk .eq i:nth-child(2){animation-delay:.12s}.talk .eq i:nth-child(3){animation-delay:.24s}.talk .eq i:nth-child(4){animation-delay:.06s}
+@keyframes b{to{height:28px}}
+@media(prefers-reduced-motion:reduce){.talk .eq i{animation:none;height:18px}}
+.tabs{display:flex;gap:4px;margin-top:8px;background:var(--acc2);padding:4px;border-radius:12px}
+.tabs button{flex:1;border:0;background:none;padding:0 4px;font-size:.78em;color:var(--mute)}
+.tabs button[aria-selected=true]{background:var(--card);color:var(--acc);font-weight:700;box-shadow:0 1px 4px #0002}
+details.set{margin-top:6px;font-size:.8em;color:var(--mute)}
+details.set summary{cursor:pointer;list-style:none}
+details.set summary::before{content:"⚙ "}
+.sets{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 0}
+#warn{background:color-mix(in srgb,var(--bad) 14%,var(--card));border-radius:10px;padding:6px 12px;margin:10px 0;font-size:.8em}
+section{display:none;padding-top:14px}section.on{display:block}
+h2{font-size:1.2em;margin:22px 0 6px;color:var(--acc)}
+h3{font-size:1em;margin:18px 0 4px;color:var(--mute);font-weight:600}
+.hint{color:var(--mute);font-size:.82em;margin:0 0 6px}
+.pair{background:var(--card);border-radius:14px;padding:12px 16px;margin:10px 0;cursor:pointer;border:1px solid var(--line);border-inline-start:5px solid var(--line);transition:.2s}
+.pair .n{float:inline-start;margin-inline-end:10px;color:var(--mute);font:600 .7em system-ui;padding-top:7px}
+.pair.now{background:var(--hi);border-inline-start-color:var(--acc)}
+.en{direction:ltr;text-align:left;font:calc(var(--fs) - 2px)/1.7 Georgia,'Times New Roman',serif}
+.ar{margin-top:2px;color:var(--acc)}
+.card,.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:10px 0}
+.q .en{margin-bottom:6px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.row span{font-size:.85em}
+.voc{display:grid;grid-template-columns:44px 1fr 1fr;gap:0;align-items:center}
+.voc>*{padding:7px 8px;border-bottom:1px solid var(--line)}
+.voc .e{direction:ltr;text-align:left;font:600 calc(var(--fs) - 3px) system-ui,sans-serif}
+.voc .h{font:600 .72em system-ui;color:var(--mute)}
+.voc button{min-height:34px;padding:0 8px}
+#bank{background:var(--acc2);border-radius:10px;padding:8px 12px}
+.q select{margin:0 4px;min-height:34px}
+details summary{cursor:pointer;color:var(--acc);font-size:.85em}
+.note{font-size:.78em;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <div class="teacher" id="t">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <h1>المحاضرة 11: التشريع<small>Legislation</small></h1>
+    <button class="pri" id="all">▶ شغّل</button>
+    <button id="stop" aria-label="إيقاف">⏹</button>
+  </div>
+  <details class="set" open><summary>الإعدادات</summary>
+    <div class="sets">
+      <select id="mode" aria-label="لغة القراءة"><option value="en">إنكليزي فقط (بدون الترجمة)</option><option value="both">إنكليزي + عربي</option><option value="ar">عربي فقط</option></select>
+      <label>السرعة <select id="rate"><option value="0.4">0.4×</option><option value="0.5">0.5×</option><option value="0.6">0.6×</option><option value="0.7" selected>0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1.0">1.0×</option><option value="1.1">1.1×</option><option value="1.25">1.25×</option></select></label>
+      <span><button id="fm" aria-label="تصغير الخط">أ−</button> <button id="fp" aria-label="تكبير الخط">أ+</button></span>
+      <select id="theme" aria-label="المظهر"><option value="">تلقائي</option><option value="light">فاتح</option><option value="dark">داكن</option></select>
+    </div>
+  </details>
+  <div class="tabs" role="tablist">
+    <button role="tab" data-s="s1" aria-selected="true">المحاضرة</button>
+    <button role="tab" data-s="s2" aria-selected="false">المصطلحات</button>
+    <button role="tab" data-s="s3" aria-selected="false">الأسئلة</button>
+    <button role="tab" data-s="s4" aria-selected="false">الترجمة</button>
+  </div>
+</header>
+<div id="warn" hidden></div>
+
+<section id="s1" class="on">
+  <p class="hint">اضغط على أي جملة حتى يقرأها المدرس.</p>
+  <div id="text"></div>
+</section>
+
+<section id="s2">
+  <div class="card voc" id="vocab"><span></span><span class="h">English</span><span class="h">العربي</span></div>
+</section>
+
+<section id="s3">
+  <h2>A. صح أو خطأ</h2><div id="tf"></div>
+  <h2>B. أكمل الفراغات</h2>
+  <p class="en" id="bank"></p><div id="fb"></div>
+  <div class="row"><button class="pri" id="chk">تحقق من الأجوبة</button><span id="fbr"></span></div>
+  <h2>C. اختيار من متعدد</h2><div id="mc"></div>
+  <p class="note">بالملف الأصلي أرقام أسئلة الاختيار هي 1 و2 و5، وهنا رتبتها 1 و2 و3.</p>
+</section>
+
+<section id="s4">
+  <h2>من الإنكليزية إلى العربية</h2><div id="t1"></div>
+  <h2>من العربية إلى الإنكليزية</h2><div id="t2"></div>
+  <p class="note">الإجابات النموذجية للمراجعة فقط، وممكن تختلف صياغتك وتبقى صحيحة.</p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const P=[
+["Legislation is the formulation of law by the appropriate organ or organs of the State.","التشريع هو صياغة القانون من قبل الجهاز أو الأجهزة المختصة في الدولة."],
+["The actual words used are part of the law; they constitute the law.","الكلمات المستخدمة فعلياً جزء من القانون، وهي التي تُشكّله."],
+["Legislation includes making new law and altering or repealing existing law.","يشمل التشريع سنّ قانون جديد، وتعديل القانون القائم أو إلغاءه."],
+["It is the easiest and most common way of developing law in modern systems.","وهو أسهل وأكثر الطرق شيوعاً لتطوير القانون في الأنظمة الحديثة."],
+["It can change the law, which the Courts cannot do.","يستطيع تغيير القانون، وهو ما لا تستطيع المحاكم فعله."],
+["Legislation can be divided into three categories.","ينقسم التشريع إلى ثلاثة أنواع."],
+["Constitutional Legislation: This is the most supreme kind. It is the constitution of the State, defining its political system and form of government.","التشريع الدستوري: هو أعلى الأنواع، وهو دستور الدولة الذي يحدد نظامها السياسي وشكل الحكم."],
+["Ordinary Legislation: The greatest part of enactments belongs to this category. It includes legal rules enacted by the legislature in accordance with the constitution.","التشريع العادي: يشكل الجزء الأكبر من القوانين، ويشمل القواعد التي تسنها السلطة التشريعية وفقاً للدستور."],
+["Subordinate Legislation: This describes legal rules enacted by the executive acting upon a delegated authority from the legislature, like enacting regulations, or an executive order.","التشريع الفرعي: قواعد تسنها السلطة التنفيذية بتفويض من السلطة التشريعية، مثل إصدار اللوائح أو الأوامر التنفيذية."]];
+const V=[["Legislation","تشريع / سنّ القوانين"],["Law","قانون"],["Organ","هيئة / جهاز"],["State","دولة"],["Constitute","يُشكّل / يؤسس"],["New law","قانون جديد"],["Existing law","قانون قائم"],["Repealing","إلغاء"],["Courts","محاكم"],["Categories","أقسام / فئات"],["Constitutional","دستوري"],["System","نظام"],["Enactments","قوانين مشرَّعة"],["Legislature","السلطة التشريعية"],["Executive order","أمر تنفيذي"]];
+const TF=[["Legislation is the formulation of law by the appropriate organ of the State.",1],["The actual words used in legislation are not part of the law.",0],["Legislation only includes making new law.",0],["Legislation the law is the easiest way to changing law in modern systems.",1],["The Courts can change the law.",0],["Legislation can be divided into four categories.",0],["Constitutional Legislation is the most supreme kind.",1],["The constitution defines the State's political system.",1],["Ordinary Legislation is the smallest part of enactments.",0],["Subordinate Legislation is made by the \"executive\" with delegated authority.",1]];
+const FB=[["Legislation is the formulation of ____ by the appropriate State organ.","law"],["Legislation includes ____ existing law.","altering"],["The ____ cannot change the law.","Courts"],["Legislation can be divided into three ____.","categories"],["Constitutional Legislation is the most ____ kind.","supreme"],["Ordinary Legislation is made in accordance with the ____.","constitution"],["Subordinate Legislation is enacted by the ____ acting upon delegated authority.","executive"],["Subordinate Legislation includes enacting ____.","regulations"]];
+const BANK=["executive","law","supreme","constitution","Courts","altering","categories","regulations"];
+const MC=[["What is \"Legislation\"?",["Making new law","Deciding court cases","Building the government"],0],["The actual words used in the law constitute the law. What is the meaning of constitute?",["Stop","Form","Destroy"],1],["Which type of legislation is the most supreme?",["Ordinary","Subordinate","Constitutional"],2]];
+const T1=[["Legislation is law formulation.","التشريع هو صياغة القانون."],["Legislation includes altering law.","يشمل التشريع تعديل القانون."],["Courts cannot change the law.","لا تستطيع المحاكم تغيير القانون."],["Legislation has three categories.","للتشريع ثلاثة أنواع."],["Constitutional law is supreme.","القانون الدستوري هو الأعلى."]];
+const T2=[["التشريع العادي هو الجزء الأكبر.","Ordinary legislation is the greatest part."],["اللوائح هي تشريع فرعي.","Regulations are subordinate legislation."]];
+
+// ---------- speech ----------
+const syn=window.speechSynthesis;let voices=[],token=0;
+function loadV(){voices=syn?syn.getVoices():[];const w=$('warn');
+  if(!syn){w.hidden=false;w.textContent='المتصفح ما يدعم النطق. جرب Chrome.';return}
+  const ar=voices.some(v=>v.lang.startsWith('ar'));
+  w.hidden=ar||!voices.length;w.textContent='ما لگيت صوت عربي بجهازك. نزّل صوت عربي من إعدادات النطق (Text-to-speech) بالموبايل، والإنكليزي يشتغل عادي.'}
+if(syn){loadV();syn.onvoiceschanged=loadV}
+function pick(lang){return voices.find(v=>v.lang.replace('_','-').startsWith(lang)&&/Google|Natural|Online/.test(v.name))||voices.find(v=>v.lang.replace('_','-').startsWith(lang))}
+function stop(){token++;syn&&syn.cancel();$('t').classList.remove('talk');document.querySelectorAll('.now').forEach(e=>e.classList.remove('now'))}
+// items: [{text,lang,el}]
+function say(items){
+  if(!syn)return;stop();const my=token;let i=0;
+  (function next(){
+    if(my!=token)return;
+    if(i>=items.length){$('t').classList.remove('talk');return}
+    const it=items[i++],u=new SpeechSynthesisUtterance(it.text);
+    u.lang=it.lang=='ar'?'ar-SA':'en-US';const v=pick(it.lang);if(v)u.voice=v;
+    u.rate=+$('rate').value;
+    u.onstart=()=>{if(my!=token)return;$('t').classList.add('talk');document.querySelectorAll('.now').forEach(e=>e.classList.remove('now'));if(it.el){it.el.classList.add('now');it.el.scrollIntoView({block:'center',behavior:'smooth'})}};
+    u.onend=u.onerror=()=>{if(my==token)next()};
+    syn.speak(u);
+  })();
+}
+const seq=(en,ar,el)=>{const m=$('mode').value,a=[];if(m!='ar')a.push({text:en,lang:'en',el});if(m!='en')a.push({text:ar,lang:'ar',el});return a};
+$('stop').onclick=stop;
+$('all').onclick=()=>say(P.flatMap(([e,a],i)=>seq(e,a,$('text').children[i])));
+
+// ---------- build ----------
+P.forEach(([e,a])=>{const d=document.createElement('div');d.className='pair';d.innerHTML=`<div class="en"><span class="n">${P.findIndex(p=>p[0]==e)+1}</span>${e}</div><div class="ar">${a}</div>`;d.onclick=()=>say(seq(e,a,d));$('text').append(d)});
+V.forEach(([e,a])=>{const b=document.createElement('button');b.textContent='🔊';b.setAttribute('aria-label','نطق '+e);b.onclick=()=>say([{text:e,lang:'en'},...($('mode').value=='en'?[]:[{text:a.split('/')[0].trim(),lang:'ar'}])]);const x=document.createElement('span');x.className='e';x.textContent=e;const y=document.createElement('span');y.textContent=a;$('vocab').append(b,x,y)});
+const speakBtn=(txt)=>{const b=document.createElement('button');b.textContent='🔊';b.onclick=()=>say([{text:txt,lang:'en'}]);return b};
+TF.forEach(([s,a],i)=>{const d=document.createElement('div');d.className='q';
+  d.innerHTML=`<div class="en">${i+1}. ${s}</div>`;const r=document.createElement('div');r.className='row';
+  r.append(speakBtn(s));
+  [['T',1],['F',0]].forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>{r.querySelectorAll('button').forEach(x=>x.className='');b.className=v==a?'ok':'no';m.textContent=v==a?'✅ صح':'❌ غلط. الجواب '+(a?'T':'F')};r.append(b)});
+  const m=document.createElement('span');r.append(m);d.append(r);$('tf').append(d)});
+$('bank').textContent='Word bank: '+BANK.join(' • ');
+FB.forEach(([s,a],i)=>{const d=document.createElement('div');d.className='q en';
+  const sel=document.createElement('select');sel.dataset.a=a;sel.innerHTML='<option value="">—</option>'+BANK.map(w=>`<option>${w}</option>`).join('');
+  const [x,y]=s.split('____');d.append(`${i+1}. ${x}`,sel,y);$('fb').append(d)});
+$('chk').onclick=()=>{let n=0;document.querySelectorAll('#fb select').forEach(s=>{const ok=s.value==s.dataset.a;if(ok)n++;s.style.outline=`3px solid ${ok?'#1f6f54':'#b4443c'}`});$('fbr').textContent=`نتيجتك: ${n}/${FB.length}`};
+MC.forEach(([q,o,a],i)=>{const d=document.createElement('div');d.className='q';
+  d.innerHTML=`<div class="en">${i+1}. ${q}</div>`;const r=document.createElement('div');r.className='row';r.append(speakBtn(q));
+  o.forEach((t,j)=>{const b=document.createElement('button');b.className='en';b.textContent=t;b.onclick=()=>{r.querySelectorAll('button.en').forEach(x=>x.className='en');b.className='en '+(j==a?'ok':'no')};r.append(b)});
+  d.append(r);$('mc').append(d)});
+function tr(host,data,fromLang,toLang){data.forEach(([q,a],i)=>{const d=document.createElement('div');d.className='q';
+  d.innerHTML=`<div class="${fromLang}">${i+1}. ${q}</div><details><summary>الإجابة النموذجية</summary><div class="${toLang}">${a}</div></details>`;
+  const b=document.createElement('button');b.textContent='🔊';b.onclick=()=>say([{text:q,lang:fromLang}]);d.prepend(b);
+  d.querySelector('summary').onclick=()=>setTimeout(()=>d.querySelector('details').open&&say([{text:a,lang:toLang}]),50);
+  host.append(d)})}
+tr($('t1'),T1,'en','ar');tr($('t2'),T2,'ar','en');
+
+// ---------- ui ----------
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  stop();document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x==b));
+  document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==b.dataset.s));scrollTo(0,0)});
+let fs=19;const setFs=n=>{fs=Math.max(15,Math.min(28,n));document.documentElement.style.setProperty('--fs',fs+'px')};
+$('fp').onclick=()=>setFs(fs+2);$('fm').onclick=()=>setFs(fs-2);
+$('theme').onchange=e=>{e.target.value?document.documentElement.dataset.theme=e.target.value:delete document.documentElement.dataset.theme};
+</script>
+</body>
+</html>
